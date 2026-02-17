@@ -6,22 +6,16 @@
 /*   By: ragolden <ragolden@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/16 13:19:11 by ragolden          #+#    #+#             */
-/*   Updated: 2026/02/16 20:10:47 by ragolden         ###   ########.fr       */
+/*   Updated: 2026/02/17 16:09:07 by ragolden         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-/*
-** push: déplace le sommet de 'src' vers 'dest'.
-** @dest: La pile qui va recevoir l'élément.
-** @src: La pile qui va perdre son premier élément.
-*/
-
 static void	push(t_stack **dest, t_stack **src)
 {
-	t_stack *node_to_push; //fait office de tmp
-	
+	t_stack	*node_to_push;
+
 	if (!*src || !src)
 		return ;
 	node_to_push = *src;
