@@ -6,7 +6,7 @@
 /*   By: ragolden <ragolden@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/17 11:47:19 by ragolden          #+#    #+#             */
-/*   Updated: 2026/02/17 18:04:01 by ragolden         ###   ########.fr       */
+/*   Updated: 2026/02/17 18:22:13 by ragolden         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,6 +39,7 @@ void	sort_three(t_stack **stack_a)
 	else if (first > second)
 		sa(*stack_a);
 }
+
 void	sort_five(t_stack **a, t_stack **b)
 {
 	int	size;

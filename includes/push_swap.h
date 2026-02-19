@@ -6,7 +6,7 @@
 /*   By: ragolden <ragolden@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/13 14:59:34 by ragolden          #+#    #+#             */
-/*   Updated: 2026/02/17 18:05:22 by ragolden         ###   ########.fr       */
+/*   Updated: 2026/02/17 18:36:39 by ragolden         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,6 +60,7 @@ void				rrr(t_stack **stack_a, t_stack **stack_b);
 long				ft_atoi_ps(const char *str, t_stack **stack);
 int					check_double(t_stack *stack, int n);
 void				parse_args(int ac, char **av, t_stack **stack_a);
+void				sort_stack(t_stack **a, t_stack **b);
 
 /* ALGO */
 

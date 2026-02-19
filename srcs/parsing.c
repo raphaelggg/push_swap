@@ -6,7 +6,7 @@
 /*   By: ragolden <ragolden@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/16 19:32:07 by ragolden          #+#    #+#             */
-/*   Updated: 2026/02/17 18:11:39 by ragolden         ###   ########.fr       */
+/*   Updated: 2026/02/19 01:08:42 by ragolden         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,24 +61,24 @@ void	parse_args(int ac, char **av, t_stack **stack_a)
 	char	**tmp;
 	long	val;
 
-	i = 1;
-	while (i < ac)
+	i = 0;
+	while (++i < ac)
 	{
-		tmp = ft_split(av[i++], ' ');
-		if (!tmp)
+		tmp = ft_split(av[i]);
+		if (!tmp || !tmp[0])
+		{
+			if (tmp)
+				free(tmp);
 			error_exit(stack_a, NULL);
-		j = 0;
-		while (tmp[j])
+		}
+		j = -1;
+		while (tmp[++j])
 		{
 			val = ft_atoi_ps(tmp[j], stack_a);
 			if (check_double(*stack_a, (int)val))
-			{
-				free_tab(tmp);
-				error_exit(stack_a, NULL);
-			}
+				(free_tab(tmp), error_exit(stack_a, NULL));
 			ft_lstadd_back_ps(stack_a, ft_lstnew_ps((int)val));
-			free(tmp[j++]);
 		}
-		free(tmp);
+		free_tab(tmp);
 	}
 }

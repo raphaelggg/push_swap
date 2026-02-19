@@ -13,7 +13,7 @@ LIBFT       = $(LIBFT_DIR)libft.a
 SRC_FILES   = algo_chunk.c \
               algo_small.c \
               algo_utils.c \
-              error_and_exit.c \
+              error_free_exit.c \
               list_utils.c \
               main.c \
               op_swap.c \
