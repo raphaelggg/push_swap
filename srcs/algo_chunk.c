@@ -6,13 +6,13 @@
 /*   By: ragolden <ragolden@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/17 11:36:38 by ragolden          #+#    #+#             */
-/*   Updated: 2026/02/17 16:10:42 by ragolden         ###   ########.fr       */
+/*   Updated: 2026/02/25 13:04:43 by ragolden         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	k_distribution_sort(t_stack **a, t_stack **b)
+void	k_sorting(t_stack **a, t_stack **b)
 {
 	int	delta;
 	int	threshold;
@@ -35,7 +35,7 @@ void	k_distribution_sort(t_stack **a, t_stack **b)
 	}
 }
 
-void	reintegration_sort(t_stack **a, t_stack **b)
+void	reintegration(t_stack **a, t_stack **b)
 {
 	int	max_idx;
 	int	pos;

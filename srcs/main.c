@@ -6,7 +6,7 @@
 /*   By: ragolden <ragolden@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/17 13:38:57 by ragolden          #+#    #+#             */
-/*   Updated: 2026/02/17 18:37:02 by ragolden         ###   ########.fr       */
+/*   Updated: 2026/02/25 13:05:02 by ragolden         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,8 +25,8 @@ void	sort_stack(t_stack **a, t_stack **b)
 		sort_five(a, b);
 	else
 	{
-		k_distribution_sort(a, b);
-		reintegration_sort(a, b);
+		k_sorting(a, b);
+		reintegration(a, b);
 	}
 }
 

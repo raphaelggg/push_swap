@@ -6,7 +6,7 @@
 /*   By: ragolden <ragolden@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/16 19:43:21 by ragolden          #+#    #+#             */
-/*   Updated: 2026/02/19 00:59:43 by ragolden         ###   ########.fr       */
+/*   Updated: 2026/02/24 16:24:29 by ragolden         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,17 +14,15 @@
 
 void	free_stack(t_stack **stack)
 {
-	t_stack	*tmp;
-	t_stack	*current;
+	t_stack	*save;
 
 	if (!stack || !*stack)
 		return ;
-	current = *stack;
-	while (current)
+	while (*stack)
 	{
-		tmp = current->next;
-		free(current);
-		current = tmp;
+		save = *stack;
+		*stack = (*stack)->next;
+		free(save);
 	}
 	*stack = NULL;
 }
